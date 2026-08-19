@@ -526,12 +526,12 @@ h6 {
 }
 
 .text-13-mb0 {
-  font-size: 13px;
+  font-size: 17px;
   margin-bottom: 0;
 }
 
 .text-13-lh16-mb0 {
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.6;
   margin-bottom: 0;
 }
@@ -987,7 +987,7 @@ h6 {
 
 /* Products Page CSS */
 .product-card {
-  margin-bottom: 30px;
+  /* margin-bottom: 30px; */
 }
 
 .product-img-wrap {
@@ -1072,7 +1072,7 @@ h6 {
 }
 
 .product-feature-list li {
-  font-size: 14px;
+  font-size: 17px;
   color: #666;
   margin-bottom: 15px;
   line-height: 1.8;
@@ -1096,7 +1096,7 @@ h6 {
   display: block;
   padding: 12px 0;
   color: #666;
-  font-size: 14px;
+  font-size: 17px;
   transition: 0.3s;
   text-decoration: none;
 }
@@ -1127,7 +1127,7 @@ h6 {
   object-fit: contain;
 }
 .product-detail-category-wrap {
-  font-size: 14px;
+  font-size: 20px;
 }
 .tab-content-title {
   font-weight: 500;
@@ -1138,11 +1138,11 @@ h6 {
   font-size: 32px;
 }
 .product-card-title-sm {
-  font-size: 12px;
+  font-size: 15px;
   min-height: 50px;
 }
 .btn-read-more-sm {
-  font-size: 12px;
+  font-size: 15px;
   padding: 6px 14px;
 }
 .sidebar-box-shadow {
@@ -1176,7 +1176,7 @@ h6 {
 /* Tablet (max-width: 991px) */
 @media (max-width: 991px) {
   .section-padding-100 {
-    padding-top: 60px !important;
+    padding-top: 60px ;
     padding-bottom: 60px !important;
   }
   .product-detail-title {
