@@ -4,11 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Products - Ashapura Impex</title>
+    <title>Ashapura Impex</title>
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
     <!-- Favicon -->
@@ -18,13 +20,15 @@
 <body>
 
     <!-- Top Bar -->
+
     <div class="top-bar">
         <div class="container d-flex justify-content-between align-items-center">
-            <div><a href="tel:+917434000266" class="text-white text-decoration-none"><i
-                        class="fas fa-phone-alt me-2"></i> +91 74340 00266</a></div>
+            <div><a href="tel:+917434000266" class="text-white text-decoration-none"><i class="fas fa-phone me-2"></i>
+                    +91 74340 00266</a></div>
             <div><a href="mailto:support@ashapuraimpex.in" class="text-white text-decoration-none"><i
                         class="fas fa-envelope me-2"></i> support@ashapuraimpex.in</a></div>
         </div>
+    </div>
     </div>
 
     <!-- Navbar -->
@@ -33,35 +37,51 @@
             <a class="navbar-brand" href="/">
                 <img src="images/logo.png" alt="Ashapura Impex" height="55">
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Ai
-                            Products</a>
-                        <ul class="dropdown-menu custom-dropdown-menu">
-                            <li><a class="dropdown-item" href="products.html">EXTENDER</a></li>
-                            <li><a class="dropdown-item" href="products.html">SPEAKER CABLE</a></li>
-                            <li><a class="dropdown-item" href="products.html">SPLITTER</a></li>
-                            <li><a class="dropdown-item" href="products.html">MATRIX SWITCHER</a></li>
-                            <li><a class="dropdown-item" href="products.html">SWITCHER</a></li>
-                            <li><a class="dropdown-item" href="products.html">KNX CABLE</a></li>
-                            <li><a class="dropdown-item" href="products.html">AUDIO CABLE & CONNECTOR</a></li>
-                            <li><a class="dropdown-item" href="products.html">PROJECTOR MOUNTS</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
-                </ul>
+            <div class="d-flex align-items-center gap-2 order-xl-3">
+                <div class="d-none d-lg-block">
+                    <a class="btn btn-brochure"
+                        href="https://drive.google.com/file/d/1RLRSG-NUNuffZwE8Q-ueIM87yEllKOjg/view?usp=sharing"
+                        target="_blank">Download Brochure</a>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarNav"
+                    style="padding: 0 5px;">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
             </div>
-            <div class="d-none d-lg-block">
-                <a class="btn btn-brochure"
-                    href="https://drive.google.com/file/d/1RLRSG-NUNuffZwE8Q-ueIM87yEllKOjg/view?usp=sharing"
-                    target="_blank">Download Brochure</a>
+            <div class="offcanvas offcanvas-end order-xl-2" tabindex="-1" id="navbarNav">
+                <div class="offcanvas-header">
+                    <a class="navbar-brand" href="/">
+                        <img src="images/logo.png" alt="Ashapura Impex" height="55">
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Ai
+                                Products</a>
+                            <ul class="dropdown-menu custom-dropdown-menu">
+                                <li><a class="dropdown-item" href="products.html">EXTENDER</a></li>
+                                <li><a class="dropdown-item" href="products.html">SPEAKER CABLE</a></li>
+                                <li><a class="dropdown-item" href="products.html">SPLITTER</a></li>
+                                <li><a class="dropdown-item" href="products.html">MATRIX SWITCHER</a></li>
+                                <li><a class="dropdown-item" href="products.html">SWITCHER</a></li>
+                                <li><a class="dropdown-item" href="products.html">KNX CABLE</a></li>
+                                <li><a class="dropdown-item" href="products.html">AUDIO CABLE & CONNECTOR</a></li>
+                                <li><a class="dropdown-item" href="products.html">PROJECTOR MOUNTS</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                        <li class="nav-item d-lg-none mt-2">
+                            <a class="btn btn-brochure"
+                                href="https://drive.google.com/file/d/1RLRSG-NUNuffZwE8Q-ueIM87yEllKOjg/view?usp=sharing"
+                                target="_blank">Download Brochure</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
     </nav>
@@ -94,7 +114,7 @@
                                 alt="4K60 HDMI Over CAT-6 Extender 50m With IR">
                         </div>
                         <h6 class="product-title">4K60 HDMI Over CAT-6 Extender 50m With IR</h6>
-                        <a href="#" class="btn btn-read-more">Read more</a>
+                        <a href="product-details.html" class="btn btn-read-more">Read more</a>
                     </div>
                 </div>
                 <!-- Product 2 -->
@@ -105,7 +125,7 @@
                                 alt="4K60 HDMI Over CAT-6 Extender 70m With KVM">
                         </div>
                         <h6 class="product-title">4K60 HDMI Over CAT-6 Extender 70m With KVM</h6>
-                        <a href="#" class="btn btn-read-more">Read more</a>
+                        <a href="product-details.html" class="btn btn-read-more">Read more</a>
                     </div>
                 </div>
                 <!-- Product 3 -->
@@ -116,7 +136,7 @@
                                 class="img-fluid" alt="4K60HDMI Over CAT-6 Extender 70m With ARC &Two Way IR">
                         </div>
                         <h6 class="product-title">4K60HDMI Over CAT-6 Extender 70m With ARC &Two Way IR</h6>
-                        <a href="#" class="btn btn-read-more">Read more</a>
+                        <a href="product-details.html" class="btn btn-read-more">Read more</a>
                     </div>
                 </div>
                 <!-- Product 4 -->
@@ -127,7 +147,7 @@
                                 alt="HDMI ARC & Optical Audio Over CAT-6 Extender 150m">
                         </div>
                         <h6 class="product-title">HDMI ARC & Optical Audio Over CAT-6 Extender 150m</h6>
-                        <a href="#" class="btn btn-read-more">Read more</a>
+                        <a href="product-details.html" class="btn btn-read-more">Read more</a>
                     </div>
                 </div>
                 <!-- Product 5 -->
@@ -138,7 +158,7 @@
                                 alt="HDMI EARC & Optical Audio Over CAT-6 Extender 100m">
                         </div>
                         <h6 class="product-title">HDMI EARC & Optical Audio Over CAT-6 Extender 100m</h6>
-                        <a href="#" class="btn btn-read-more">Read more</a>
+                        <a href="product-details.html" class="btn btn-read-more">Read more</a>
                     </div>
                 </div>
             </div>
@@ -149,13 +169,13 @@
     <footer class="footer">
         <div class="container">
             <div class="row">
-                <div class="col-md-3 mb-4">
+                <div class="col-md-6 col-lg-3 col-xl-3 mb-4">
                     <img src="images/logo.png" alt="Ashapura Impex" class="footer-logo mb-3 footer-logo-img">
                     <p class="text-muted mt-3 footer-text-muted">Whether you're setting up a home office, upgrading your
                         network infrastructure, or enhancing your gaming setup, we've got the cables you need to stay
                         connected seamlessly. Here's what you can expect from our website.</p>
                 </div>
-                <div class="col-md-3 mb-4 ps-lg-5">
+                <div class="col-md-6 col-lg-3 col-xl-3 mb-4  ps-lg-5">
                     <h5>Information</h5>
                     <ul class="footer-links">
                         <li><a href="about.html">About Us</a></li>
@@ -164,10 +184,10 @@
                         <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3 mb-4">
+                <div class="col-md-6 col-lg-3 col-xl-3 mb-4">
                     <h5>Contact Info</h5>
                     <ul class="footer-links">
-                        <li><a href="tel:+917434000266"><i class="fas fa-phone-alt me-2 text-danger"></i> +91 74340
+                        <li><a href="tel:+917434000266"><i class="fas fa-phone me-2 text-danger"></i> +91 74340
                                 00266</a></li>
                         <li><a href="mailto:support@ashapuraimpex.in"><i class="fas fa-envelope me-2 text-danger"></i>
                                 support@ashapuraimpex.in</a></li>
@@ -177,7 +197,7 @@
                                 (Guj.), India.</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3 mb-4">
+                <div class="col-md-6 col-lg-3 col-xl-3 mb-4">
                     <h5>Social Media</h5>
                     <div class="social-icons mt-3">
                         <a href="https://www.facebook.com/" target="_blank" class="facebook"><i

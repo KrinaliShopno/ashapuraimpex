@@ -20,13 +20,15 @@
 <body>
 
     <!-- Top Bar -->
+
     <div class="top-bar">
         <div class="container d-flex justify-content-between align-items-center">
-            <div><a href="tel:+917434000266" class="text-white text-decoration-none"><i
-                        class="fas fa-phone-alt me-2"></i> +91 74340 00266</a></div>
+            <div><a href="tel:+917434000266" class="text-white text-decoration-none"><i class="fas fa-phone me-2"></i>
+                    +91 74340 00266</a></div>
             <div><a href="mailto:support@ashapuraimpex.in" class="text-white text-decoration-none"><i
                         class="fas fa-envelope me-2"></i> support@ashapuraimpex.in</a></div>
         </div>
+    </div>
     </div>
 
     <!-- Navbar -->
@@ -35,35 +37,51 @@
             <a class="navbar-brand" href="/">
                 <img src="images/logo.png" alt="Ashapura Impex" height="55">
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Ai
-                            Products</a>
-                        <ul class="dropdown-menu custom-dropdown-menu">
-                            <li><a class="dropdown-item" href="products.html">EXTENDER</a></li>
-                            <li><a class="dropdown-item" href="products.html">SPEAKER CABLE</a></li>
-                            <li><a class="dropdown-item" href="products.html">SPLITTER</a></li>
-                            <li><a class="dropdown-item" href="products.html">MATRIX SWITCHER</a></li>
-                            <li><a class="dropdown-item" href="products.html">SWITCHER</a></li>
-                            <li><a class="dropdown-item" href="products.html">KNX CABLE</a></li>
-                            <li><a class="dropdown-item" href="products.html">AUDIO CABLE & CONNECTOR</a></li>
-                            <li><a class="dropdown-item" href="products.html">PROJECTOR MOUNTS</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
-                </ul>
+            <div class="d-flex align-items-center gap-2 order-xl-3">
+                <div class="d-none d-lg-block">
+                    <a class="btn btn-brochure"
+                        href="https://drive.google.com/file/d/1RLRSG-NUNuffZwE8Q-ueIM87yEllKOjg/view?usp=sharing"
+                        target="_blank">Download Brochure</a>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarNav"
+                    style="padding: 0 5px;">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
             </div>
-            <div class="d-none d-lg-block">
-                <a class="btn btn-brochure"
-                    href="https://drive.google.com/file/d/1RLRSG-NUNuffZwE8Q-ueIM87yEllKOjg/view?usp=sharing"
-                    target="_blank">Download Brochure</a>
+            <div class="offcanvas offcanvas-end order-xl-2" tabindex="-1" id="navbarNav">
+                <div class="offcanvas-header">
+                    <a class="navbar-brand" href="/">
+                        <img src="images/logo.png" alt="Ashapura Impex" height="55">
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Ai
+                                Products</a>
+                            <ul class="dropdown-menu custom-dropdown-menu">
+                                <li><a class="dropdown-item" href="products.html">EXTENDER</a></li>
+                                <li><a class="dropdown-item" href="products.html">SPEAKER CABLE</a></li>
+                                <li><a class="dropdown-item" href="products.html">SPLITTER</a></li>
+                                <li><a class="dropdown-item" href="products.html">MATRIX SWITCHER</a></li>
+                                <li><a class="dropdown-item" href="products.html">SWITCHER</a></li>
+                                <li><a class="dropdown-item" href="products.html">KNX CABLE</a></li>
+                                <li><a class="dropdown-item" href="products.html">AUDIO CABLE & CONNECTOR</a></li>
+                                <li><a class="dropdown-item" href="products.html">PROJECTOR MOUNTS</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                        <li class="nav-item d-lg-none mt-2">
+                            <a class="btn btn-brochure"
+                                href="https://drive.google.com/file/d/1RLRSG-NUNuffZwE8Q-ueIM87yEllKOjg/view?usp=sharing"
+                                target="_blank">Download Brochure</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
     </nav>
@@ -155,7 +173,7 @@
     <!-- Why Choose Us -->
     <section class="why-choose-us text-center">
         <div class="container">
-            <h2 class="mb-5 section-title-dark">Why Choose Us</h2>
+            <h2 class="mb-5 section-title-white">Why Choose Us</h2>
             <div class="row">
                 <div class="col-md-4 mb-4">
                     <div class="feature-card">
@@ -203,9 +221,11 @@
                     <!-- Testimonial 1 -->
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <i class="fas fa-quote-left quote-icon"></i>
-                            <h5 class="testimonial-company-title">Pro Acoustic Center</h5>
-                            <p class="text-muted text-14">Imported Speaker is excellent.</p>
+                            <div class="r-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <h5 class="testimonial-company-title">Pro Acoustic Center</h5>
+                                <p class="text-muted text-14 review-desc">Imported Speaker is excellent.</p>
+                            </div>
                             <div class="testimonial-author">
                                 <img src="images/user.png" alt="User">
                                 <h6>Rashid Dabawala</h6>
@@ -215,9 +235,12 @@
                     <!-- Testimonial 2 -->
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <i class="fas fa-quote-left quote-icon"></i>
-                            <h5 class="testimonial-company-title">The Electrical Hub</h5>
-                            <p class="text-muted text-14">Your product was fantastic. As far as I know</p>
+                            <div class="r-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <h5 class="testimonial-company-title">The Electrical Hub</h5>
+                                <p class="text-muted text-14 review-desc">Your product was fantastic. As far as I know
+                                </p>
+                            </div>
                             <div class="testimonial-author">
                                 <img src="images/user.png" alt="User">
                                 <h6>Rashid Dabawala</h6>
@@ -227,9 +250,12 @@
                     <!-- Testimonial 3 -->
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <i class="fas fa-quote-left quote-icon"></i>
-                            <h5 class="testimonial-company-title">Kanfox Technology</h5>
-                            <p class="text-muted text-14">Very attractive products and quality always.</p>
+                            <div class="r-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <h5 class="testimonial-company-title">Kanfox Technology</h5>
+                                <p class="text-muted text-14 review-desc">Very attractive products and quality always.
+                                </p>
+                            </div>
                             <div class="testimonial-author">
                                 <img src="images/user.png" alt="User">
                                 <h6>Kanfox Technology</h6>
@@ -239,9 +265,12 @@
                     <!-- Testimonial 4 -->
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <i class="fas fa-quote-left quote-icon"></i>
-                            <h5 class="testimonial-company-title">Nitesh Hutke</h5>
-                            <p class="text-muted text-14">Very good quality product & service solution.</p>
+                            <div class="r-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <h5 class="testimonial-company-title">Nitesh Hutke</h5>
+                                <p class="text-muted text-14 review-desc">Very good quality product & service solution.
+                                </p>
+                            </div>
                             <div class="testimonial-author">
                                 <img src="images/user.png" alt="User">
                                 <h6>Nitesh Hutke</h6>
@@ -250,9 +279,11 @@
                     </div>
                     <div class="swiper-slide">
                         <div class="testimonial-card">
-                            <i class="fas fa-quote-left quote-icon"></i>
-                            <h5 class="testimonial-company-title">Tech World</h5>
-                            <p class="text-muted text-14">Great solutions for our corporate needs.</p>
+                            <div class="r-content">
+                                <i class="fas fa-quote-left quote-icon"></i>
+                                <h5 class="testimonial-company-title">Tech World</h5>
+                                <p class="text-muted text-14 review-desc">Great solutions for our corporate needs.</p>
+                            </div>
                             <div class="testimonial-author">
                                 <img src="images/user.png" alt="User">
                                 <h6>Tech Admin</h6>
@@ -270,13 +301,13 @@
     <footer class="footer">
         <div class="container">
             <div class="row">
-                <div class="col-md-3 mb-4">
+                <div class="col-md-6 col-lg-3 col-xl-3 mb-4">
                     <img src="images/logo.png" alt="Ashapura Impex" class="footer-logo mb-3 footer-logo-img">
                     <p class="text-muted mt-3 footer-text-muted">Whether you're setting up a home office, upgrading your
                         network infrastructure, or enhancing your gaming setup, we've got the cables you need to stay
                         connected seamlessly. Here's what you can expect from our website.</p>
                 </div>
-                <div class="col-md-3 mb-4 ps-lg-5">
+                <div class="col-md-6 col-lg-3 col-xl-3 mb-4  ps-lg-5">
                     <h5>Information</h5>
                     <ul class="footer-links">
                         <li><a href="about.html">About Us</a></li>
@@ -285,10 +316,10 @@
                         <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3 mb-4">
+                <div class="col-md-6 col-lg-3 col-xl-3 mb-4">
                     <h5>Contact Info</h5>
                     <ul class="footer-links">
-                        <li><a href="tel:+917434000266"><i class="fas fa-phone-alt me-2 text-danger"></i> +91 74340
+                        <li><a href="tel:+917434000266"><i class="fas fa-phone me-2 text-danger"></i> +91 74340
                                 00266</a></li>
                         <li><a href="mailto:support@ashapuraimpex.in"><i class="fas fa-envelope me-2 text-danger"></i>
                                 support@ashapuraimpex.in</a></li>
@@ -298,7 +329,7 @@
                                 (Guj.), India.</a></li>
                     </ul>
                 </div>
-                <div class="col-md-3 mb-4">
+                <div class="col-md-6 col-lg-3 col-xl-3 mb-4">
                     <h5>Social Media</h5>
                     <div class="social-icons mt-3">
                         <a href="https://www.facebook.com/" target="_blank" class="facebook"><i
